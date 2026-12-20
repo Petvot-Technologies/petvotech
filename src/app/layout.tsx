@@ -27,7 +27,15 @@ const inter = Inter({
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 const ZOHO_WIDGET_ID = process.env.NEXT_PUBLIC_ZOHO_WIDGET_ID;
 
+const OG_IMAGE = {
+  url: "/og-image.jpg",
+  width: 1200,
+  height: 630,
+  alt: "Petvot Technologies: Technology That Grows With Your Business",
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.petvotech.com"),
   title: {
     default: "Petvot Tech | Technology That Grows With Your Business",
     template: "%s | Petvot Tech",
@@ -60,6 +68,7 @@ export const metadata: Metadata = {
     title: "Petvot Tech | Technology That Grows With Your Business",
     description:
       "Enterprise-grade digital solutions without enterprise complexity.",
+    images: [OG_IMAGE],
   },
 
   twitter: {
@@ -67,6 +76,7 @@ export const metadata: Metadata = {
     title: "Petvot Tech | Technology That Grows With Your Business",
     description:
       "Enterprise-grade digital solutions without enterprise complexity.",
+    images: [OG_IMAGE],
   },
 
   robots: {
